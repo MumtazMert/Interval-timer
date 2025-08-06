@@ -1,4 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Learning Timer
+
+Master your learning with proven techniques.
+
+## Overview
+
+**Learning Timer** is a productivity web app built with Next.js that helps you structure your study or work sessions using scientifically-backed time management techniques. Track your progress, visualize your learning streaks, and stay motivated with a beautiful, responsive interface.
+
+## Features
+
+- ⏱️ **Interval Timer**: Choose from popular productivity techniques (Pomodoro, 52/17 Rule, 90-Minute Rule, and more).
+- 🧠 **Technique Selector**: Pick a method that fits your workflow and switch anytime.
+- 📅 **Learning Calendar**: Visualize your daily learning sessions.
+- 📊 **Weekly Stats**: See your total sessions, minutes, and current streak at a glance.
+- 🌗 **Dark Mode**: Toggle between light and dark themes.
+- ⚡ **Fast & Responsive**: Built with Next.js, Zustand, and Tailwind CSS.
+
+## Supported Techniques
+
+- **Pomodoro**: 25min work, 5min break
+- **52/17 Rule**: 52min work, 17min break
+- **90-Minute Rule**: 90min focused work, 20min break
+- **Time Blocking**: 60min focused blocks, 15min break
+- **Eisenhower Matrix**: 45min priority tasks, 15min break
+- **80/20 Rule (Pareto)**: 40min high-impact work, 10min break
+- **Flowtime Technique**: Work until a natural break
+- **Two-Minute Rule**: 2min quick tasks, 1min break
 
 ## Getting Started
 
@@ -18,20 +44,16 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tech Stack
 
-## Learn More
+- [Next.js](https://nextjs.org/)
+- [React](https://react.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Zustand](https://zustand-demo.pmnd.rs/)
+- [Recharts](https://recharts.org/) (for stats visualization)
+- [Radix UI](https://www.radix-ui.com/) (for accessible UI components)
 
-To learn more about Next.js, take a look at the following resources:
+## Contributing
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Contributions are welcome! Please open an issue or submit a pull request.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# Interval-timer
